@@ -16,3 +16,10 @@ The first image in each section is the original image. The second image is the s
     <a><img src="https://github.com/rekkit/style-bank-tensorflow/blob/develop/style/picasso.jpeg"></a>
 	<a><img src="https://github.com/rekkit/style-bank-tensorflow/blob/develop/styled/petrovaradin-picasso.jpg"></a>
 </div>
+
+## Starry Night applied to a photograph of the Ruzica church on Kalemegdan
+<div>
+    <a><img src="https://github.com/rekkit/style-bank-tensorflow/blob/develop/content/The-Grand-Belgrade-Fortress-and-Park-Kalemegdan.jpg"></a>
+    <a><img src="https://github.com/rekkit/style-bank-tensorflow/blob/develop/style/Van_Gogh_-_Starry_Night.jpeg"></a>
+	<a><img src="https://github.com/rekkit/style-bank-tensorflow/blob/develop/styled/kalemegdan-starry-night.jpg"></a>
+</div>
