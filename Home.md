@@ -3,12 +3,12 @@ This is a Tensorflow implementation of the StyleBank style transfer paper, which
 
 <div class="row">
   <div class="column">
-    <img src="https://github.com/rekkit/style-bank-tensorflow/blob/develop/content/novi-sad-colorful-buildings.jpg" alt="Snow" style="width:33%">
+    <img src="https://github.com/rekkit/style-bank-tensorflow/blob/develop/content/novi-sad-colorful-buildings.jpg" alt="Snow" width = 33%>
   </div>
   <div class="column">
-    <img src="https://github.com/rekkit/style-bank-tensorflow/blob/develop/style/The_Creation_of_Adam.jpeg" alt="Forest" style="width:33%">
+    <img src="https://github.com/rekkit/style-bank-tensorflow/blob/develop/style/The_Creation_of_Adam.jpeg" alt="Forest"  width = 33%>
   </div>
   <div class="column">
-    <img src="https://github.com/rekkit/style-bank-tensorflow/blob/develop/styled/novi-sad-colorful-adam-and-god.jpg" alt="Mountains" style="width:33%">
+    <img src="https://github.com/rekkit/style-bank-tensorflow/blob/develop/styled/novi-sad-colorful-adam-and-god.jpg" alt="Mountains"  width = 33%>
   </div>
 </div>
