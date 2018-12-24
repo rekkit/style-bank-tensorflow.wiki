@@ -9,3 +9,10 @@ The first image in each section is the original image. The second image is the s
     <a><img src="https://github.com/rekkit/style-bank-tensorflow/blob/develop/style/The_Creation_of_Adam.jpeg"></a>
 	<a><img src="https://github.com/rekkit/style-bank-tensorflow/blob/develop/styled/novi-sad-colorful-adam-and-god.jpg"></a>
 </div>
+
+## Picasso applied to a photograph of the Petrovaradin Fortress
+<div>
+    <a><img src="https://github.com/rekkit/style-bank-tensorflow/blob/develop/content/The-Petrovaradin-Fortress-Dejan-Vid%C5%BEanovi%C4%87-1.jpg"></a>
+    <a><img src="https://github.com/rekkit/style-bank-tensorflow/blob/develop/style/picasso.jpeg"></a>
+	<a><img src="https://github.com/rekkit/style-bank-tensorflow/blob/develop/styled/petrovaradin-picasso.jpg"></a>
+</div>
